@@ -60,5 +60,8 @@
 * [Es.lipsum](https://es.lipsum.com/)
 * [FontAwesome](https://fontawesome.com/)
 
+### Herramienta para creación de mapa del sitio:
+* [Whimsical](https://whimsical.com/URJB2pD6TKyyCMy3ap272t)
+
 
 
