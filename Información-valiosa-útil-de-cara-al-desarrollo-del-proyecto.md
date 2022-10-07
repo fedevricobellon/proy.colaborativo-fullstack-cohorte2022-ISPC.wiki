@@ -6,12 +6,12 @@
 * [Iconscout](https://iconscout.com/)
 * [Fontawesome](https://fontawesome.com/)
 
-### Herramientas HTML:
+### Herramientas HTML
 * [HTML-minifier](https://html-minifier.com/)
 * [HTML ColorCode](https://htmlcolorcodes.com/es/)
 * [W3schools](https://www.w3schools.com/)
 
-### Herramientas CSS:
+### Herramientas CSS
 * [CSS Gradient](https://cssgradient.io/)
 * [CSS Layout](https://csslayout.io/)
 * [Getwaves](https://getwaves.io/)
@@ -20,13 +20,13 @@
 * [CSS3](https://www.css3.me/)
 * [CSS-Minifier](https://cssminifier.com/)
 
-### Herramientas BootStrap:
+### Herramientas BootStrap
 * [Icons.getbootstrap](https://icons.getbootstrap.com/)
 * [Themes.getbootstrap](https://themes.getbootstrap.com/)
 * [Bootswatch](https://bootswatch.com/)
 * [Getbootstrap](https://getbootstrap.com/)
 
-### Herramientas e Imágenes Alta resolución:
+### Herramientas e Imágenes Alta resolución
 * [Freepik](https://www.freepik.es/)
 * [Pexels](https://www.pexels.com/es-es/)
 * [MotionArray](https://motionarray.com/)
@@ -42,7 +42,7 @@
 * [Flaticon](https://www.flaticon.es/)
 * [Boxicons](https://boxicons.com/)
 
-### Herramientas FrontEnd:
+### Herramientas FrontEnd
 * [Codepen](https://codepen.io/)
 * [Modernizr](https://modernizr.com/)
 * [BrowserShots](https://browsershots.org/)
@@ -55,7 +55,7 @@
 * [Figma](https://www.figma.com/)
 * [JavasScript-minifier](https://www.minifier.org/)
 
-### Fuentes:
+### Fuentes
 * [fonts.google](https://fonts.google.com/)
 * [Es.lipsum](https://es.lipsum.com/)
 * [FontAwesome](https://fontawesome.com/)
