@@ -7,5 +7,11 @@
 
 * Actualización del formulario IEEE830 para reflejar el Sprint 1.
 
+* Revisión de avances.
+
+* Muestra de las tareas listas.
+
+* Distribución de las tareas faltantes.
+
 
 
