@@ -1,3 +1,1 @@
 * A raíz de que los colaboradores no podían editar las issues y asignarlas al proyecto, se procedió a dar carácter de Admin a todos para que puedan trabajar con libertad.
-
-* Considerar el cambio de nombre de la app, nombre actual Cabañapp, debido a que la letra ñ no suele usarle en programación porque no es una letra que se encuentra en el idioma inglés, el cual se consideración el lenguaje primario internacional. Sugerencia: Cabaniapp // CabaniApp
