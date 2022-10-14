@@ -1,4 +1,4 @@
-# Spring Planning
+# Sprint Planning
 
 ## Fecha: 7/10/2022 
 
