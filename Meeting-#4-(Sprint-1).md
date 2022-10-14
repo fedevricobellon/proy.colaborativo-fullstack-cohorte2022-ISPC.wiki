@@ -1,4 +1,4 @@
-# Daily Scrum
+# Spring Planning
 
 ## Fecha: 7/10/2022 
 
