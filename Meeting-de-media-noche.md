@@ -1,0 +1,1 @@
+Entre Day, Gastón y Diego implementamos ciertas mejoras de cara a unificar todos los estilos del front, parte admin y parte cliente. Creamos un mismo estilo a todas las páginas, lo que implico modificar un poco las estructuras html de los compañeros, pero dejamos comentarios sobre los cambios dentro de cada html en particular para que les sea mas fácil entender lo que hicimos
