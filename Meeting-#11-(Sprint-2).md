@@ -1,4 +1,4 @@
-# DAILY SCRUM
+# SPRINT PLANNING
  
 ## Fecha 23/10 
 
