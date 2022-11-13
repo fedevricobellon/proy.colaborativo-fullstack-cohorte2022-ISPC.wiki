@@ -1,7 +1,9 @@
 # Daily Scrum
 
-Los compañeros:
+## En 3 reuniones, distribuidas en diferentes momentos de día, se comenzó con el armado del script para la parte Administrador con MySQL.
+
+Compañeros que se reunieron:
 * Gaston Alejandro Scattarella
 * Juan Diego Coianiz
 * Castillo Lamas Dayana
-En 3 reuniones meeting comenzaron con el armado del script para la parte Administrador con MySQL.
+
