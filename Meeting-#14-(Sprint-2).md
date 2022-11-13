@@ -1,5 +1,7 @@
 # Daily Scrum
 
+## Fecha 25/10
+
 * Di Bella Maximiliano Dante
 * Jesica Alvarez
 * Patricia Ester Castillo
